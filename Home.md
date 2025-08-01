@@ -1,5 +1,5 @@
 Welcome to the cng-meter-reader wiki!
-[[_TOC_]]
+
 
 
 
